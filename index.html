@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Guia da VM</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      height: 100vh;
+      background-image: url('data:image/jpeg;base64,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');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .container {
+      background-color: rgba(255, 255, 255, 0.9);
+      padding: 40px;
+      border-radius: 10px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.2);
+      text-align: center;
+      width: 80%;
+      max-width: 800px;
+    }
+
+    .topic {
+      background-color: #f0f4f8;
+      margin: 20px 0;
+      padding: 20px;
+      border-radius: 8px;
+      font-size: 1.2em;
+      font-weight: bold;
+      color: #333;
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        width: 95%;
+        padding: 20px;
+      }
+
+      .topic {
+        font-size: 1em;
+        padding: 15px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="topic">1. Instalação da VM + ISO</div>
+    <div class="topic">2. Instalando NGINX e subindo um HTML</div>
+    <div class="topic">3. Script e comandos para verificação com Webhook</div>
+  </div>
+</body>
+</html>
