@@ -2,7 +2,7 @@
 
 # Configurações
 URL="http://localhost"
-WEBHOOK_URL="https://discord.com/api/webhooks/1405118286269517925/8MTZw2py0AmPfD7nS-HFQZmKWGUjZn9C8eLvkSGTpjH0XqsWVsPIVBI_oEEBVYJ8VO5q"
+WEBHOOK_URL="https://discord.aqui vai seu link do webhook"
 LOG_FILE="/var/log/meu_script.log"
 TIMESTAMP=$(/usr/bin/date '+%Y-%m-%d %H:%M:%S')
 
